@@ -7,6 +7,9 @@ bool loginuser(const string& username,const string& password){
 bool checkUsername(const string& username) {
     return username == "Kyatheshwar";
 }
+bool checkPassword(const string& password) {
+    return password == "2026201009";
+}
 int main(){
     string user,pass;
     cout<<"Username :"<<endl;
