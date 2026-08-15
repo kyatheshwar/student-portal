@@ -12,8 +12,24 @@ void themeSetting() {
     cout << "Theme: Default" << endl;
 }
 int main() {
+    int choice;
+
     showSettings();
-    notificationSetting();
-    themeSetting();
+
+    cout << "\n1. Notifications" << endl;
+    cout << "2. Theme" << endl;
+    cout << "Enter choice: ";
+    cin >> choice;
+
+    if (choice == 1) {
+        notificationSetting();
+    }
+    else if (choice == 2) {
+        themeSetting();
+    }
+    else {
+        cout << "Invalid choice." << endl;
+    }
+
     return 0;
 }
