@@ -16,7 +16,7 @@ int main(){
     cin>>user;
     cout<<"Password : "<<endl;
     cin>>pass;
-    if(loginuser(user,pass)){
+    if(checkUsername(user) && checkPassword(pass)){
         cout<<"SUCCEESSFULLLLLLL !"<<endl;
     }
     else cout<<"SUS !!"<<endl;
