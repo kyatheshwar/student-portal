@@ -11,6 +11,16 @@ int main(){
     getline(cin,rollno);
     cout<<"\nWelcome " << name << endl;
     cout<<"Roll number : "<< rollno <<endl;
+    //
+    int choice;
+    cout<<"\n 1.View profile"<<endl;
+    cout<<"2.View Dashboard"<<endl;
+    cout<<"Enter your choice : ";
+    cin>>choice;
+    
+    if(choice==1) cout<<"Viewing student profile ..."<<endl;
+    else if(choice==2) cout<<"Opening student dashboard .."<<endl;
+    else cout<<"INVALID BRO"<<endl;
     return 0;
 }
 
