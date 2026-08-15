@@ -8,3 +8,10 @@ Student Portal is a simple C++ project that manages basic student-related featur
 - Git Bash
 - C++ compiler
 - Visual Studio Code
+
+## Setup
+
+1. Clone the repository.
+2. Open the project folder in VS Code.
+3. Make sure a C++ compiler is installed.
+4. Open Git Bash in the project folder.
