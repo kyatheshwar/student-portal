@@ -8,8 +8,12 @@ void showSettings() {
 void notificationSetting() {
     cout << "Notifications: Enabled" << endl;
 }
+void themeSetting() {
+    cout << "Theme: Default" << endl;
+}
 int main() {
     showSettings();
     notificationSetting();
+    themeSetting();
     return 0;
 }
