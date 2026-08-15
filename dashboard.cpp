@@ -9,8 +9,12 @@ void showCourseDetails() {
     cout << "\nCourse: Software Systems Development" << endl;
     cout << "Semester: 1" << endl;
 }
+void showAttendance() {
+    cout << "\nAttendance: 85%" << endl;
+}
 int main() {
     showDashboard();
     showCourseDetails();
+    showAttendance();
     return 0;
 }
