@@ -21,3 +21,9 @@ Student Portal is a simple C++ project that manages basic student-related featur
 Use the following command to compile the project:
 
 g++ main.cpp -o student-portal
+
+## Run
+
+After compiling the project, run it using:
+
+./student-portal
