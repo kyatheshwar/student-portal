@@ -4,6 +4,9 @@ using namespace std;
 bool loginuser(const string& username,const string& password){
     return username =="Kyatheshwar" && password =="2026201009";
 }
+bool checkUsername(const string& username) {
+    return username == "Kyatheshwar";
+}
 int main(){
     string user,pass;
     cout<<"Username :"<<endl;
