@@ -18,8 +18,19 @@ void displaycourse(){
 }
 int main() {
     string course ="Software System development II";
-    display("Kyatheshwar", "2026201009","kyatheshwar.guduri@students.iiit.ac.in");
-    displaycourse();
+    int choice;
+
+    cout << "1. View Profile" << endl;
+    cout << "2. View Course" << endl;
+    cout << "Enter your choice: ";
+    cin >> choice;
+
+    if (choice == 1) display("Kyatheshwar", "2026201009","kyatheshwar.guduri@students.iiit.ac.in");
+    else if (choice == 2) {
+        displaycourse();
+    }
+    else cout<<"Invalid"<<endl;
+    
     updateCourse(course);
     cout<<"Course :"<<course<<endl;
     
