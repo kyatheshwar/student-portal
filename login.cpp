@@ -1,0 +1,18 @@
+#include <bits/stdc++.h>
+#include <iostream>
+using namespace std;
+bool loginuser(const string& username,const string& password){
+    return username =="Kyatheshwar" && password =="2026201009";
+}
+int main(){
+    string user,pass;
+    cout<<"Username :"<<endl;
+    cin>>user;
+    cout<<"Password : "<<endl;
+    cin>>pass;
+    if(loginuser(user,pass)){
+        cout<<"SUCCEESSFULLLLLLL !"<<endl;
+    }
+    else cout<<"SUS !!"<<endl;
+    return 0;
+}
