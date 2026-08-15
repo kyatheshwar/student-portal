@@ -13,8 +13,21 @@ void showAttendance() {
     cout << "\nAttendance: 85%" << endl;
 }
 int main() {
+    int choice;
     showDashboard();
-    showCourseDetails();
-    showAttendance();
+    cout << "\n1. Course details" << endl;
+    cout << "2. Attendance" << endl;
+    cout << "Enter choice: ";
+    cin >> choice;
+
+    if (choice == 1) {
+        showCourseDetails();
+    }
+    else if (choice == 2) {
+        showAttendance();
+    }
+    else {
+        cout << "Invalid choice." << endl;
+    }
     return 0;
 }
