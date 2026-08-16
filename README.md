@@ -2,6 +2,7 @@
 
 Student Portal is a simple C++ project that manages basic student-related features such as login, profile information, dashboard details, and settings.
 
+The project is also used to demonstrate Git concepts such as branching, merging, stashing, conflict resolution, and version tagging.
 ## Required Tools
 
 - Git
