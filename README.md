@@ -28,3 +28,11 @@ g++ main.cpp -o student-portal
 After compiling the project, run it using:
 
 ./student-portal
+
+## Project Structure
+
+- main.cpp - Main student portal program
+- login.cpp - Login functionality
+- dashboard.cpp - Dashboard functionality
+- settings.cpp - Settings functionality
+- src/ - Student profile module
