@@ -43,3 +43,11 @@ After compiling the project, run it using:
 - Commit changes with clear messages.
 - Merge completed features into main.
 - Push changes to GitHub.
+
+## Branches
+
+- feature - Student menu
+- login - Login functionality
+- profile - Student profile
+- dashboard - Dashboard
+- settings - Portal settings
