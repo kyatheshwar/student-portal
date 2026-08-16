@@ -9,7 +9,7 @@ int main(){
     getline(cin,name);
     cout<<"enter roll number :";
     getline(cin,rollno);
-    cout<<"\nWelcome " << name << endl;
+    cout<<"\nHello !!! " << name << endl;
     cout<<"Roll number : "<< rollno <<endl;
     //
     int choice;
