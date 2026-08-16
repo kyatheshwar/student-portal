@@ -21,6 +21,9 @@ int main(){
     if(choice==1) cout<<"Viewing student profile ..."<<endl;
     else if(choice==2) cout<<"Opening student dashboard .."<<endl;
     else cout<<"INVALID BRO"<<endl;
+    cout << "\nStudent portal version: 1.0" << endl;
+    cout << "More features coming soon..." << endl;
+    cout << "Student portal loaded successfully." << endl;
     return 0;
 }
 
