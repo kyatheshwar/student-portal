@@ -51,3 +51,7 @@ After compiling the project, run it using:
 - profile - Student profile
 - dashboard - Dashboard
 - settings - Portal settings
+
+## Release
+
+Current version: v1.0
