@@ -36,3 +36,10 @@ After compiling the project, run it using:
 - dashboard.cpp - Dashboard functionality
 - settings.cpp - Settings functionality
 - src/ - Student profile module
+
+## Git Workflow
+
+- Create a branch for new features.
+- Commit changes with clear messages.
+- Merge completed features into main.
+- Push changes to GitHub.
