@@ -5,10 +5,10 @@ Student Portal is a simple C++ project that manages basic student-related featur
 The project is also used to demonstrate Git concepts such as branching, merging, stashing, conflict resolution, and version tagging.
 ## Required Tools
 
-- Git
-- Git Bash
-- C++ compiler
-- Visual Studio Code
+- Git - Version control
+- Git Bash - Run Git commands
+- C++ compiler - Compile the code
+- VS Code - Edit project files
 
 ## Setup
 
